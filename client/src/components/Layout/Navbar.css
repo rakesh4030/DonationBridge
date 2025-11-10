@@ -1,0 +1,89 @@
+/* src/components/Layout/Navbar.css */
+
+/* Custom Navbar Styling */
+.navbar-custom {
+    background: linear-gradient(90deg, #f0c25e 0%, #69cf80 100%);
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    padding: 0.75rem 1rem; /* Adjusted padding slightly for container */
+    box-shadow: 0 4px 8px rgba(239, 144, 144, 0.03);
+    transition: background 0.3s ease;
+  }
+  
+  /* Custom Brand Styling */
+  .navbar-brand-custom {
+    font-weight: 700;
+    font-size: 1.6rem;
+    color: #ffffff !important; /* Use !important to override Bootstrap potentially */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease-in-out;
+    display: inline-block; /* Needed for transform */
+  }
+  
+  .navbar-brand-custom:hover {
+    transform: scale(1.03);
+    color: #ffffff !important; /* Ensure hover color stays white */
+  }
+  
+  /* Custom Nav Link Styling */
+  .navbar-link-custom {
+    font-size: 1.5rem;
+    margin-left: 15px;
+    padding: 8px 12px;
+    color: #e0f2e9 !important; /* Lighter green-tinted white */
+    font-weight: 500;
+    border-radius: 4px;
+    transition: color 0.3s ease, background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  /* Ensure proper spacing for the first link if needed */
+  .navbar-custom .navbar-nav:not(:last-child) .navbar-link-custom:first-child {
+     margin-left: 0; /* Remove margin if it's the very first link */
+  }
+  
+  .navbar-link-custom:hover {
+    color: #ffffff !important; /* Bright white on hover */
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-1px);
+    text-decoration: none; /* Remove underline if it appears on hover */
+  }
+  
+  /* Custom Navbar Text Styling */
+  .navbar-text-custom {
+    font-size: 0.95rem;
+    color: #c8e6c9 !important; /* Softer green-white */
+    margin-right: 1rem;
+    margin-left: 1rem;
+    /* Use flex alignment from parent Nav if possible, or: */
+    display: flex;
+    align-items: center;
+  }
+  
+  /* Custom Logout Button Styling */
+  .navbar-logout-button {
+    border: 1px solid #a5d6a7; /* Lighter green border */
+    color: #a5d6a7; /* Lighter green text */
+    background-color: transparent; /* Make it look like outline */
+    margin-left: 10px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    padding: 0.3rem 0.75rem;
+    font-size: 0.9rem;
+    border-radius: 0.25rem; /* Standard Bootstrap button radius */
+    line-height: 1.5; /* Align text vertically */
+    cursor: pointer; /* Add pointer cursor */
+  }
+  
+  .navbar-logout-button:hover,
+  .navbar-logout-button:focus { /* Add focus state for accessibility */
+    background-color: #11c473; /* White background on hover */
+    color: #1e7e34; /* Dark green text on hover */
+    border-color: #ffffff; /* White border */
+    transform: translateY(-1px); /* Slight lift */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow on hover */
+    outline: none; /* Remove default focus outline if needed */
+  }
+  
+  /* Ensure vertical alignment in the nav */
+  .navbar-custom .navbar-collapse .navbar-nav:last-child {
+      align-items: center;
+  }
